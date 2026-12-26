@@ -2,6 +2,8 @@
 
 An interactive, beginner-friendly Bubble Sort visualizer built with HTML, CSS, and vanilla JavaScript. It shows how adjacent comparisons and swaps gradually sort an array.
 
+🇹🇷 HTML, CSS ve saf JavaScript ile geliştirilen, yeni başlayanlara uygun etkileşimli bir Bubble Sort görselleştirme uygulaması. Komşu elemanların karşılaştırılması ve yer değiştirmesiyle bir dizinin adım adım nasıl sıralandığını gösterir.
+
 ## Features
 
 - Visualize eight values as bars.
